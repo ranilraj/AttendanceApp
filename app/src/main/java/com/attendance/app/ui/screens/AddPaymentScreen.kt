@@ -90,7 +90,7 @@ fun AddPaymentScreen(
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                leadingIcon = { Icon(Icons.Default.CurrencyRupee, contentDescription = null) }
+                leadingIcon = { Icon(Icons.Default.AttachMoney, contentDescription = null) }
             )
             
             OutlinedTextField(

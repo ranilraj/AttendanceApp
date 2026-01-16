@@ -7,7 +7,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavGraph.Companion.findStartDestination
-import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -17,7 +16,6 @@ import androidx.navigation.navArgument
 import com.attendance.app.AttendanceApplication
 import com.attendance.app.ui.screens.*
 import com.attendance.app.viewmodel.*
-import kotlinx.coroutines.launch
 import java.util.*
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -38,8 +36,6 @@ fun AppNavigation(
     
     val pinSetupState by settingsViewModel.pinSetupState.collectAsState()
     var isAuthenticated by remember { mutableStateOf(false) }
-    
-    val scope = rememberCoroutineScope()
     
     // Determine start destination
     val startDestination = remember(pinSetupState) {
